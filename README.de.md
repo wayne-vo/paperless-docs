@@ -177,7 +177,7 @@ Gut zu wissen:
 
 ## Selbst hosten
 
-Das Docker-Image wird automatisch gebaut: `ghcr.io/robinvonmises/paperless-docs:latest` (amd64 + arm64).
+Das Docker-Image wird automatisch gebaut: `ghcr.io/wayne-vo/paperless-docs:latest` (amd64 + arm64).
 Es ist ein kleiner nginx-Container, der die App ausliefert. Er hat zwei Betriebsarten:
 
 | | **Feste Instanz** | **Adresse bei der Anmeldung** |
@@ -192,7 +192,7 @@ Es ist ein kleiner nginx-Container, der die App ausliefert. Er hat zwei Betriebs
 ```yaml
 services:
   docs:
-    image: ghcr.io/robinvonmises/paperless-docs:latest
+    image: ghcr.io/wayne-vo/paperless-docs:latest
     restart: unless-stopped
     ports:
       - "8090:80"
@@ -214,7 +214,7 @@ Dann im Reverse Proxy einen Host darauf zeigen lassen, z. B. `docs.example.com` 
 ```yaml
 services:
   docs:
-    image: ghcr.io/robinvonmises/paperless-docs:latest
+    image: ghcr.io/wayne-vo/paperless-docs:latest
     restart: unless-stopped
     ports:
       - "8090:80"
